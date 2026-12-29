@@ -31,11 +31,11 @@ Here are some ideas to get you started:
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
 
 <!-- BEGIN YOUTUBE-CARDS -->
+[![2026](https://ytcards.demolab.com/?id=hl6FVV5M0bw&title=2026&lang=en&timestamp=1798560628&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5 "2026")](https://www.youtube.com/shorts/hl6FVV5M0bw)
 [![How to make 76 Million Euro](https://ytcards.demolab.com/?id=T2VUDMNa-70&title=How+to+make+76+Million+Euro&lang=en&timestamp=1798553409&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5 "How to make 76 Million Euro")](https://www.youtube.com/shorts/T2VUDMNa-70)
 [![It starts with a cube](https://ytcards.demolab.com/?id=map8xw78woU&title=It+starts+with+a+cube&lang=en&timestamp=1798546533&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5 "It starts with a cube")](https://www.youtube.com/watch?v=map8xw78woU)
 [![Pencil drawing](https://ytcards.demolab.com/?id=oKB6zNknnjU&title=Pencil+drawing&lang=en&timestamp=1798484129&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5 "Pencil drawing")](https://www.youtube.com/shorts/oKB6zNknnjU)
 [![Codex Usage Bar #ai #free #download](https://ytcards.demolab.com/?id=mC4F2TzjgBQ&title=Codex+Usage+Bar+%23ai+%23free+%23download&lang=en&timestamp=1798451132&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5 "Codex Usage Bar #ai #free #download")](https://www.youtube.com/watch?v=mC4F2TzjgBQ)
 [![Codex usage bar - with more layouts](https://ytcards.demolab.com/?id=arx0GHnUvow&title=Codex+usage+bar+-+with+more+layouts&lang=en&timestamp=1798395002&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5 "Codex usage bar - with more layouts")](https://www.youtube.com/watch?v=arx0GHnUvow)
-[![Trading strategies #trading #strategy #AI](https://ytcards.demolab.com/?id=Bot5_fodGpY&title=Trading+strategies+%23trading+%23strategy+%23AI&lang=en&timestamp=1798178430&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5 "Trading strategies #trading #strategy #AI")](https://www.youtube.com/watch?v=Bot5_fodGpY)
 <!-- END YOUTUBE-CARDS -->
 
